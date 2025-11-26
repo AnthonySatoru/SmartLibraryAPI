@@ -1,0 +1,6 @@
+@SmartLibrary_HostAddress = https://localhost:7188/swagger/
+
+GET {{SmartLibrary_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
